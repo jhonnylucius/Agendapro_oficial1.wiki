@@ -73,4 +73,3 @@ O AgendaPRO foi desenvolvido para facilitar a conexão entre prestadores de serv
 - Pagamentos Integrados: possibilidade de pagar diretamente pelo aplicativo.
 - Mensagens Diretas: bate-papo entre clientes e prestadores.
 - Gestão Avançada de Agenda: para visualizar compromissos de forma semanal e mensal.
-- Se precisar ajustar ou incluir mais detalhes, é só pedir! 😊
