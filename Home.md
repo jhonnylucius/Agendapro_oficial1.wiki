@@ -10,7 +10,7 @@ Este Wiki servirá como uma referência para o desenvolvimento, uso e funcionali
 - [Tecnologias Utilizadas](https://github.com/jhonnylucius/agendaPro/wiki/Tecnologias-Utilizadas)
 - [Guia de Instalação](https://github.com/jhonnylucius/agendaPro/wiki/Guia-de-Instala%C3%A7%C3%A3o)
 - [Funcionalidades](https://github.com/jhonnylucius/agendaPro/wiki/Funionalidades)
-- [Estrutura do Código](https://github.com/jhonnylucius/agendaPro/wiki/Estrutura-do-C%C3%B3digo)
+- [Estrutura do Código](https://github.com/jhonnylucius/Agendapro_oficial1/wiki/Estrutura-do-C%C3%B3digo)
 - [Comandos para projetos Flutter com firebase](https://github.com/jhonnylucius/Agendapro_oficial1/wiki/Comandos-para-projetos-Flutter-com-firebase)
 - [Como Contribuir](https://github.com/jhonnylucius/agendaPro/wiki/Como-Contribuir)
 
