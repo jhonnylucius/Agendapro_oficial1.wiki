@@ -1,4 +1,4 @@
-Welcome to the Agendapro_oficial1 wiki!
+Welcome to the Agendapro wiki!
 
 # AgendaPRO
 Bem-vindo à documentação oficial do **AgendaPRO**!
