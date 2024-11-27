@@ -1,5 +1,3 @@
-# Configuração do Firebase, Facebook e Gmail para Login no Projeto
-
 Este guia explica como configurar o Firebase, o login com Facebook e o login com Gmail para o seu projeto.
 
 ---
